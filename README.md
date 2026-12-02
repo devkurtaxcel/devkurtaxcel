@@ -1,13 +1,11 @@
-# Hi, I'm Kurt Axcel!
-- **Education:** Studying BS Computer Science at Cavite State University - Main Campus.
-- **Location:** Based in Cavite, Philippines.
-- **Focus:** Building AI-driven integrations, high-performance full-stack applications, and immersive motion design.
+# Hi, I'm Kurt Axcel Peñano
+
+**Building AI tools and systems for businesses.** Designed around how your business already works.
+
 - **Philosophy:** Bridging the gap between raw engineering performance and premium aesthetics.
+- **Shipped:** [Project TLNTIK](https://tlntik.kurtaxcel.com), spot.ph, Iwas Scam, better-post, documented on my [blog](https://blog.kurtaxcel.com).
 
-**What I build:** custom-built AI for businesses in the Philippines and abroad, designed around how each business already works. I build in public at [blog.kurtaxcel.com](https://blog.kurtaxcel.com). Have a problem in mind? Message me through [links.kurtaxcel.com](https://links.kurtaxcel.com).
-- **[Project TLNTIK](https://tlntik.kurtaxcel.com), spot.ph, Iwas Scam, better-post**: shipped projects, documented on my [blog](https://blog.kurtaxcel.com).
-
-📩 Work with me: **[hello@kurtaxcel.com](mailto:hello@kurtaxcel.com)** · All links: [links.kurtaxcel.com](https://links.kurtaxcel.com)
+**Wanna work with me?** Hire me, projects or partnerships: **[hello@kurtaxcel.com](mailto:hello@kurtaxcel.com)** · All links: [links.kurtaxcel.com](https://links.kurtaxcel.com)
 
 
 ---
