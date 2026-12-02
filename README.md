@@ -1,5 +1,11 @@
 # Hi, I'm Kurt Axcel Peñano
 
+<p align="left">
+  <a href="https://github.com/devkurtaxcel">
+    <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=600&size=24&pause=1000&color=3ECF8E&width=500&lines=Building+AI+Tools+%26+Systems+for+Businesses;AI-Integrated+Web+Apps;Tech+Community+Builder;Building+in+Public,+With+Real+Numbers" alt="Typing SVG" />
+  </a>
+</p>
+
 **Building AI tools and systems for businesses.** Designed around how your business already works.
 
 - **Philosophy:** Bridging the gap between raw engineering performance and premium aesthetics.
