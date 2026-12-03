@@ -110,6 +110,11 @@ A state-of-the-art developer landing page engineered for zero-stutter navigation
 
 ## GitHub Metrics
 
+### My 2026 GitHub Wrapped
+<p align="center">
+  <a href="https://git-wrapped.com/profiles/devkurtaxcel?theme=2"><img src="https://git-wrapped.com/api/github/wrapped-card?username=devkurtaxcel&theme=2" alt="My 2026 GitHub Wrapped" /></a>
+</p>
+
 ### Snake Contribution Game
 <p align="center">
   <picture>
