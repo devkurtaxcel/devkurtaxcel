@@ -1,0 +1,3 @@
+# Daily Log
+
+- 2026-12-12 — Finals day: DCIT 50 final exam. Cross-posted a Message to Myself page across Instagram, TikTok, and Threads, and restyled a confidentiality agreement into plain formal formatting. No project commits today, so this checkpoint keeps the day honest.
